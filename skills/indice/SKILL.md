@@ -1,25 +1,15 @@
 ---
 name: indice
-description: "Índice de los 136 formularios de Contratos de trabajo y contratación laboral. Úsala cuando el usuario pida un documento de esta materia y no esté claro qué formulario usar: propone el adecuado y lo abre. Requiere Jurisprudenciator."
+description: "Índice de los 54 formularios de Contratos de trabajo y contratación laboral — Recursos, Escritos de trámite, Comunicaciones y cartas y Actas, estatutos y escrituras. Úsala cuando el usuario pida un documento de esta materia y no esté claro qué formulario usar: propone el adecuado y lo abre. Requiere Jurisprudenciator."
 ---
 
-# Contratos de trabajo y contratación laboral: índice de formularios
+# Contratos de trabajo y contratación laboral — Recursos, Escritos de trámite, Comunicaciones y cartas y Actas, estatutos y escrituras: índice de formularios
 
-> Plugin `formularios-contratos-de-trabajo` · 136 formularios · normativa revisada el 25-11-2026.
+> Plugin `formularios-contratos-de-trabajo` · 54 formularios · normativa revisada el 25-11-2026.
 
 ## Qué es
 
 Para contratar: contratos indefinidos, temporales y formativos tras la reforma de 2021, fijos discontinuos, relaciones laborales especiales (alta dirección, deportistas, artistas, representantes de comercio, hogar), periodo de prueba, pactos y cláusulas del contrato, ETT y cesión de trabajadores, y su información y comunicación.
-
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Contrato de trabajo indefinido a tiempo completo»
-- «Contrato de trabajo de deportista profesional»
-- «Pacto de no competencia postcontractual»
 
 ## Instrucciones para Claude
 
@@ -46,105 +36,26 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-contratos-de-trabajo:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-contratos-de-trabajo:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
+
+### Otras partes de esta colección
+
+Si el formulario que se pide no está en esta lista, puede estar en otra parte (plugin aparte, también con Jurisprudenciator):
+
+- `formularios-contratos-de-trabajo-contratos-1`: Contratos y pactos I
+- `formularios-contratos-de-trabajo-contratos-2`: Contratos y pactos II
+- `formularios-contratos-de-trabajo-contratos-3`: Contratos y pactos III
+- `formularios-contratos-de-trabajo-contratos-4`: Contratos y pactos IV
 
 ### Recursos (1)
 
 | Código | Formulario | Skill |
 |---|---|---|
 | LAB-0106 | Recurso del aspirante contra la denegación de su admisión como socio trabajador de cooperativa | `recurso-aspirante-contra-denegacion-admision-como-lab-0106` |
-
-### Contratos, pactos y cláusulas (82)
-
-| Código | Formulario | Skill |
-|---|---|---|
-| LAB-0021 | Contrato indefinido del Plan de Recuperación (en valenciano) | `contrato-indefinido-plan-recuperacion-valenciano-lab-0021` |
-| LAB-0022 | Contrato de trabajo de pescadores (en inglés) | `contrato-trabajo-pescadores-ingles-lab-0022` |
-| LAB-0023 | Contrato de trabajo de pescadores (en euskera) | `contrato-trabajo-pescadores-euskera-lab-0023` |
-| LAB-0024 | Contrato de trabajo de pescadores (en catalán) | `contrato-trabajo-pescadores-catalan-lab-0024` |
-| LAB-0025 | Contrato de trabajo de pescadores (en gallego) | `contrato-trabajo-pescadores-gallego-lab-0025` |
-| LAB-0026 | Contrato de trabajo de pescadores (en valenciano) | `contrato-trabajo-pescadores-valenciano-lab-0026` |
-| LAB-0027 | Contrato indefinido del Plan de Recuperación (en catalán) | `contrato-indefinido-plan-recuperacion-catalan-lab-0027` |
-| LAB-0028 | Contrato indefinido del Plan de Recuperación (en euskera) | `contrato-indefinido-plan-recuperacion-euskera-lab-0028` |
-| LAB-0029 | Contrato indefinido del Plan de Recuperación (en gallego) | `contrato-indefinido-plan-recuperacion-gallego-lab-0029` |
-| LAB-0030 | Contrato indefinido del Plan de Recuperación | `contrato-indefinido-plan-recuperacion-lab-0030` |
-| LAB-0031 | Contrato de formación en alternancia del Plan de Recuperación (en valenciano) | `contrato-formacion-alternancia-plan-recuperacion-lab-0031` |
-| LAB-0032 | Contrato formativo de práctica profesional del Plan de Recuperación (en valenciano) | `contrato-formativo-practica-profesional-plan-lab-0032` |
-| LAB-0033 | Contrato formativo de práctica profesional del Plan de Recuperación (en catalán) | `contrato-formativo-practica-profesional-plan-lab-0033` |
-| LAB-0034 | Contrato de formación en alternancia del Plan de Recuperación (en euskera) | `contrato-formacion-alternancia-plan-recuperacion-lab-0034` |
-| LAB-0035 | Contrato de formación en alternancia del Plan de Recuperación (en catalán) | `contrato-formacion-alternancia-plan-recuperacion-lab-0035` |
-| LAB-0036 | Contrato de formación en alternancia del Plan de Recuperación (en gallego) | `contrato-formacion-alternancia-plan-recuperacion-lab-0036` |
-| LAB-0037 | Contrato formativo de práctica profesional del Plan de Recuperación (en euskera) | `contrato-formativo-practica-profesional-plan-lab-0037` |
-| LAB-0038 | Contrato formativo de práctica profesional del Plan de Recuperación (en gallego) | `contrato-formativo-practica-profesional-plan-lab-0038` |
-| LAB-0039 | Contrato formativo de práctica profesional del Plan de Recuperación | `contrato-formativo-practica-profesional-plan-lab-0039` |
-| LAB-0040 | Contrato de formación en alternancia del Plan de Recuperación | `contrato-formacion-alternancia-plan-recuperacion-lab-0040` |
-| LAB-0041 | Contrato temporal del Plan de Recuperación (en valenciano) | `contrato-temporal-plan-recuperacion-valenciano-lab-0041` |
-| LAB-0042 | Contrato temporal del Plan de Recuperación (en gallego) | `contrato-temporal-plan-recuperacion-gallego-lab-0042` |
-| LAB-0043 | Contrato temporal del Plan de Recuperación (en euskera) | `contrato-temporal-plan-recuperacion-euskera-lab-0043` |
-| LAB-0044 | Contrato temporal del Plan de Recuperación (en catalán) | `contrato-temporal-plan-recuperacion-catalan-lab-0044` |
-| LAB-0045 | Contrato temporal del Plan de Recuperación | `contrato-temporal-plan-recuperacion-lab-0045` |
-| LAB-0046 | Contrato formativo para la práctica profesional (en valenciano) | `contrato-formativo-practica-profesional-valenciano-lab-0046` |
-| LAB-0047 | Contrato formativo para la práctica profesional (en catalán) | `contrato-formativo-practica-profesional-catalan-lab-0047` |
-| LAB-0048 | Contrato formativo para la práctica profesional (en gallego) | `contrato-formativo-practica-profesional-gallego-lab-0048` |
-| LAB-0049 | Contrato formativo para la práctica profesional (en euskera) | `contrato-formativo-practica-profesional-euskera-lab-0049` |
-| LAB-0050 | Contrato formativo en alternancia (en catalán) | `contrato-formativo-alternancia-catalan-lab-0050` |
-| LAB-0051 | Contrato formativo en alternancia (en gallego) | `contrato-formativo-alternancia-gallego-lab-0051` |
-| LAB-0052 | Contrato formativo en alternancia (en euskera) | `contrato-formativo-alternancia-euskera-lab-0052` |
-| LAB-0053 | Contrato formativo en alternancia (en valenciano) | `contrato-formativo-alternancia-valenciano-lab-0053` |
-| LAB-0054 | Contrato laboral temporal (en valenciano) | `contrato-laboral-temporal-valenciano-lab-0054` |
-| LAB-0055 | Contrato laboral temporal (en gallego) | `contrato-laboral-temporal-gallego-lab-0055` |
-| LAB-0056 | Contrato laboral temporal (en euskera) | `contrato-laboral-temporal-euskera-lab-0056` |
-| LAB-0057 | Contrato laboral temporal (en catalán) | `contrato-laboral-temporal-catalan-lab-0057` |
-| LAB-0058 | Contrato laboral indefinido (en gallego) | `contrato-laboral-indefinido-gallego-lab-0058` |
-| LAB-0059 | Contrato laboral indefinido (en euskera) | `contrato-laboral-indefinido-euskera-lab-0059` |
-| LAB-0060 | Contrato laboral indefinido (en valenciano) | `contrato-laboral-indefinido-valenciano-lab-0060` |
-| LAB-0061 | Contrato laboral indefinido (en catalán) | `contrato-laboral-indefinido-catalan-lab-0061` |
-| LAB-0062 | Contrato de actuación de toreros, novilleros y rejoneadores | `contrato-actuacion-toreros-novilleros-rejoneadores-lab-0062` |
-| LAB-0063 | Contrato laboral de colaboración para formar una cuadrilla | `contrato-laboral-colaboracion-formar-cuadrilla-lab-0063` |
-| LAB-0065 | Contrato de artistas de duración determinada (relación laboral especial) | `contrato-artistas-duracion-determinada-relacion-lab-0065` |
-| LAB-0066 | Contrato de personal técnico y auxiliar artístico de duración determinada | `contrato-personal-tecnico-auxiliar-artistico-duracion-lab-0066` |
-| LAB-0067 | Contrato de servicios profesionales | `contrato-servicios-profesionales-lab-0067` |
-| LAB-0068 | Contrato de trabajo de pescadores | `contrato-trabajo-pescadores-lab-0068` |
-| LAB-0072 | Cláusulas adicionales del contrato de grupo | `clausulas-adicionales-contrato-grupo-lab-0072` |
-| LAB-0074 | Contrato del autónomo económicamente dependiente (TRADE) | `contrato-autonomo-economicamente-dependiente-trade-lab-0074` |
-| LAB-0076 | Cláusulas adicionales del contrato de trabajo | `clausulas-adicionales-contrato-trabajo-lab-0076` |
-| LAB-0078 | Contrato de patrón de embarcaciones de recreo | `contrato-patron-embarcaciones-recreo-lab-0078` |
-| LAB-0081 | Acuerdo con voluntarios | `acuerdo-voluntarios-lab-0081` |
-| LAB-0082 | Contrato de interinidad de profesor de religión | `contrato-interinidad-profesor-religion-lab-0082` |
-| LAB-0083 | Contrato indefinido de profesor de religión | `contrato-indefinido-profesor-religion-lab-0083` |
-| LAB-0084 | Contrato de personal civil de establecimientos militares | `contrato-personal-civil-establecimientos-militares-lab-0084` |
-| LAB-0085 | Contrato laboral por tiempo indefinido | `contrato-laboral-tiempo-indefinido-lab-0085` |
-| LAB-0086 | Contrato formativo en alternancia de trabajo y formación | `contrato-formativo-alternancia-trabajo-formacion-lab-0086` |
-| LAB-0087 | Contrato laboral de duración determinada | `contrato-laboral-duracion-determinada-lab-0087` |
-| LAB-0088 | Contrato formativo para obtener la práctica profesional adecuada a los estudios | `contrato-formativo-obtener-practica-profesional-lab-0088` |
-| LAB-0091 | Acuerdo tripartito de cesión de un trabajador de la empresa cedente a la cesionaria | `acuerdo-tripartito-cesion-trabajador-empresa-cedente-lab-0091` |
-| LAB-0092 | Contrato de formación como integrante de una cuadrilla taurina | `contrato-formacion-como-integrante-cuadrilla-taurina-lab-0092` |
-| LAB-0094 | Contrato de trabajo de empleado de hogar adaptado a la regulación de 2011 | `contrato-trabajo-empleado-hogar-adaptado-regulacion-lab-0094` |
-| LAB-0095 | Contrato entre el titular del hogar y el empleado para el servicio del hogar familiar | `contrato-entre-titular-hogar-empleado-servicio-hogar-lab-0095` |
-| LAB-0096 | Contrato de la relación laboral especial de abogado en despacho | `contrato-relacion-laboral-especial-abogado-despacho-lab-0096` |
-| LAB-0097 | Cláusula adicional del contrato que asigna al trabajador su grupo profesional | `clausula-adicional-contrato-asigna-trabajador-grupo-lab-0097` |
-| LAB-0102 | Acuerdo entre entidades deportivas para la cesión temporal de un deportista profesional | `acuerdo-entre-entidades-deportivas-cesion-temporal-lab-0102` |
-| LAB-0107 | Acuerdo del consejo rector que deniega la admisión de un socio trabajador en la cooperativa | `acuerdo-consejo-rector-deniega-admision-socio-lab-0107` |
-| LAB-0108 | Acuerdo del consejo rector que admite a un socio trabajador en la cooperativa | `acuerdo-consejo-rector-admite-socio-trabajador-lab-0108` |
-| LAB-0113 | Contrato de contrata de obras o servicios entre empresa principal y contratista | `contrato-contrata-obras-servicios-entre-empresa-lab-0113` |
-| LAB-0114 | Contrato de alta dirección para un trabajador promocionado internamente | `contrato-alta-direccion-trabajador-promocionado-lab-0114` |
-| LAB-0115 | Contrato de trabajo de facultativo residente en formación sanitaria especializada | `contrato-trabajo-facultativo-residente-formacion-lab-0115` |
-| LAB-0119 | Contrato de opción sobre acciones (stock options) ligado a un contrato de alta dirección | `contrato-opcion-sobre-acciones-stock-options-ligado-lab-0119` |
-| LAB-0122 | Contrato indefinido de artista en espectáculos públicos (relación laboral especial) | `contrato-indefinido-artista-espectaculos-publicos-lab-0122` |
-| LAB-0123 | Contrato de trabajo de alta dirección (relación laboral especial) | `contrato-trabajo-alta-direccion-relacion-laboral-lab-0123` |
-| LAB-0124 | Contrato de trabajo de deportista profesional (relación laboral especial) | `contrato-trabajo-deportista-profesional-relacion-lab-0124` |
-| LAB-0125 | Contrato de trabajo de representante de comercio (relación laboral especial) | `contrato-trabajo-representante-comercio-relacion-lab-0125` |
-| LAB-0126 | Contrato de trabajo de un jugador de fútbol profesional con su club | `contrato-trabajo-jugador-futbol-profesional-club-lab-0126` |
-| LAB-0129 | Contrato tipo del convenio colectivo para jugadores profesionales de baloncesto de la Liga ACB | `contrato-tipo-convenio-colectivo-jugadores-lab-0129` |
-| LAB-0130 | Contrato tipo del convenio colectivo para jugadores profesionales de balonmano de la Liga ASOBAL | `contrato-tipo-convenio-colectivo-jugadores-lab-0130` |
-| LAB-0131 | Contrato tipo del convenio colectivo para corredores ciclistas profesionales | `contrato-tipo-convenio-colectivo-corredores-ciclistas-lab-0131` |
-| LAB-0132 | Contrato tipo del convenio colectivo para futbolistas profesionales | `contrato-tipo-convenio-colectivo-futbolistas-lab-0132` |
-| LAB-0140 | Contrato de trabajo de grupo entre la empresa y el jefe del grupo | `contrato-trabajo-grupo-entre-empresa-jefe-grupo-lab-0140` |
-
 ### Estatutos, actas, certificaciones y escrituras (5)
 
 | Código | Formulario | Skill |
@@ -154,7 +65,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0134 | Certificado de la empresa, sin efectos académicos, de las prácticas realizadas por el trabajador | `certificado-empresa-sin-efectos-academicos-practicas-lab-0134` |
 | LAB-0137 | Certificado de la empresa al terminar el contrato para la formación y el aprendizaje | `certificado-empresa-terminar-contrato-formacion-lab-0137` |
 | LAB-0138 | Certificado de la empresa al terminar el contrato para la obtención de práctica profesional | `certificado-empresa-terminar-contrato-obtencion-lab-0138` |
-
 ### Comunicaciones, requerimientos y cartas (9)
 
 | Código | Formulario | Skill |
@@ -168,7 +78,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0127 | Requerimiento al representante de comercio para que entregue sus partes diarios de trabajo | `requerimiento-representante-comercio-entregue-partes-lab-0127` |
 | LAB-0141 | Comunicación de la ETT a la empresa usuaria con la documentación de los trabajadores cedidos | `comunicacion-ett-empresa-usuaria-documentacion-lab-0141` |
 | LAB-0142 | Comunicación de la empresa usuaria a la ETT de los incumplimientos del trabajador cedido | `comunicacion-empresa-usuaria-ett-incumplimientos-lab-0142` |
-
 ### Escritos de trámite y otros (39)
 
 | Código | Formulario | Skill |
